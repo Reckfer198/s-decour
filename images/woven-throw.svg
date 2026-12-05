@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="800" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#EEECE5"/><stop offset="1" stop-color="#D8D2C6"/></linearGradient>
+    <linearGradient id="fabric" x1="270" y1="330" x2="570" y2="745" gradientUnits="userSpaceOnUse"><stop stop-color="#D7CBB7"/><stop offset="1" stop-color="#AFA18C"/></linearGradient>
+    <linearGradient id="seat" x1="180" y1="560" x2="620" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#968878"/><stop offset="1" stop-color="#665D51"/></linearGradient>
+    <filter id="shadow" x="120" y="350" width="590" height="480" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h800v900H0z"/>
+  <path fill="#C5C0B4" d="M0 700h800v200H0z"/>
+  <path fill="#F4F1E9" d="M78 80h242v365H78z"/>
+  <path stroke="#D3CFC5" stroke-width="8" d="M199 80v365M78 260h242"/>
+  <ellipse cx="414" cy="748" fill="#534C43" opacity=".18" rx="270" ry="33"/>
+  <g filter="url(#shadow)" opacity=".17"><path fill="#302C26" d="M216 470h410v260H216z"/></g>
+  <path fill="url(#seat)" d="M170 560c0-23 18-41 41-41h364c23 0 41 18 41 41v148H170V560Z"/>
+  <path fill="#554D43" d="M190 697h24v104h-24zm374 0h24v104h-24z"/>
+  <path fill="url(#fabric)" d="M273 396c34-32 84-37 126-22l72 26c25 9 44 31 48 57l30 176c5 31-19 59-50 59H312c-34 0-58-31-50-64l42-174c5-23-8-43-31-58Z"/>
+  <path stroke="#EEE5D6" stroke-opacity=".65" stroke-width="3" d="M298 445c30 17 64 25 99 24m-119 31c36 17 76 25 117 23m-126 31c41 18 84 26 128 23m-135 29c46 18 93 26 141 22"/>
+  <path fill="#C7B9A5" d="M283 637h281v31H283z"/>
+  <path stroke="#B6A891" stroke-width="4" d="M302 668v29m31-29v29m31-29v29m31-29v29m31-29v29m31-29v29m31-29v29m31-29v29m31-29v29"/>
+  <path fill="#F4F1E9" fill-opacity=".72" d="M0 0h800v900H0z"/>
+  <path stroke="#FFFFFF" stroke-opacity=".45" stroke-width="2" d="M0 0h800v900H0z"/>
+</svg>
